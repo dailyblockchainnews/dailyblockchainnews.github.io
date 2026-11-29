@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en-GB" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Centralized Is Ethereum Block Building? Three Layers</title>
+<meta name="description" content="How centralized is Ethereum block building? A few builders can shape winning blocks, while relays and slot-by-slot proposer selection create separate dependencies.">
+<link rel="canonical" href="https://dailyblockchainnews.github.io/ethereum-block-building-builders-relays-and-proposers/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#1a1817">
+<meta name="author" content="The Hashbeam Desk"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Hashbeam">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Ethereum Block Building: Builders, Relays and Proposers">
+<meta property="og:description" content="How centralized is Ethereum block building? A few builders can shape winning blocks, while relays and slot-by-slot proposer selection create separate dependencies.">
+<meta property="og:url" content="https://dailyblockchainnews.github.io/ethereum-block-building-builders-relays-and-proposers/">
+<meta property="og:image" content="https://dailyblockchainnews.github.io/assets/covers/ethereum-block-building-builders-relays-and-proposers-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ethereum Block Building: Builders, Relays and Proposers"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ethereum Block Building: Builders, Relays and Proposers">
+<meta name="twitter:description" content="How centralized is Ethereum block building? A few builders can shape winning blocks, while relays and slot-by-slot proposer selection create separate dependencies.">
+<meta property="article:published_time" content="2026-11-29T02:26:44+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&amp;family=Inter:wght@400;500;600;700&amp;family=Martian+Mono:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/s9b31fc2faf.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Hashbeam" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://dailyblockchainnews.github.io/#website",
+      "name": "Hashbeam",
+      "url": "https://dailyblockchainnews.github.io/",
+      "publisher": {
+        "@id": "https://dailyblockchainnews.github.io/#org"
+      },
+      "inLanguage": "en-GB",
+      "description": "Hashbeam reports crypto news: protocol upgrades, network security, exchanges, stablecoins, regulation and market structure across blockchains and tokens."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://dailyblockchainnews.github.io/ethereum-block-building-builders-relays-and-proposers/#webpage",
+      "url": "https://dailyblockchainnews.github.io/ethereum-block-building-builders-relays-and-proposers/",
+      "name": "How Centralized Is Ethereum Block Building? Three Layers",
+      "isPartOf": {
+        "@id": "https://dailyblockchainnews.github.io/#website"
+      },
+      "inLanguage": "en-GB"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://dailyblockchainnews.github.io/ethereum-block-building-builders-relays-and-proposers/#article",
+      "headline": "Ethereum Block Building: Builders, Relays and Proposers",
+      "isAccessibleForFree": true,
+      "description": "How centralized is Ethereum block building? A few builders can shape winning blocks, while relays and slot-by-slot proposer selection create separate dependencies.",
+      "datePublished": "2026-11-29T02:26:44+00:00",
+      "dateModified": "2026-11-29T02:26:44+00:00",
+      "url": "https://dailyblockchainnews.github.io/ethereum-block-building-builders-relays-and-proposers/",
+      "mainEntityOfPage": {
+        "@id": "https://dailyblockchainnews.github.io/ethereum-block-building-builders-relays-and-proposers/#webpage"
+      },
+      "inLanguage": "en-GB",
+      "author": {
+        "@id": "https://dailyblockchainnews.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://dailyblockchainnews.github.io/#org"
+      },
+      "wordCount": 714,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://dailyblockchainnews.github.io/assets/covers/ethereum-block-building-builders-relays-and-proposers-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://dailyblockchainnews.github.io/assets/covers/ethereum-block-building-builders-relays-and-proposers-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://dailyblockchainnews.github.io/assets/covers/ethereum-block-building-builders-relays-and-proposers-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dailyblockchainnews.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ethereum Block Building: Builders, Relays and Proposers",
+          "item": "https://dailyblockchainnews.github.io/ethereum-block-building-builders-relays-and-proposers/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://dailyblockchainnews.github.io/#org",
+      "name": "Hashbeam",
+      "url": "https://dailyblockchainnews.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://dailyblockchainnews.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://dailyblockchainnews.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://dailyblockchainnews.github.io/how-we-report/"
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s1fb3751" href="#main">Skip to main content</a>
+<header class="s21c5601">
+  <div class="sf4f0dbb s6484681">
+    <a class="s0f7e155" href="/">Hashbeam</a>
+    <p class="sd2d39e8">Crypto protocols, markets and policy</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="sf4f0dbb s1522634">
+  <header class="s1b91d5f">
+    <p class="sa3e22fc"><time class="s39232be" datetime="2026-11-29T02:26:44+00:00">2026-11-29 02:26 UTC</time><span class="s6100180">19957b</span></p>
+    <h1 class="s06f00f2">Ethereum Block Building: Builders, Relays and Proposers</h1>
+<p class="s32df8ee">How centralized is Ethereum block building? A few builders can shape winning blocks, while relays and slot-by-slot proposer selection create separate dependencies.</p>    <p class="sc82b695"><span>The Hashbeam Desk</span><span class="s9d2a29e">·</span><time datetime="2026-11-29T02:26:44+00:00">Nov 29, 2026 · 02:26 UTC</time><span class="s9d2a29e">·</span><span class="s15340cb">4 min read</span></p>
+  </header>
+  <figure class="sd0e714b"><img width="1200" height="630" fetchpriority="high" class="sb855dc0" src="/assets/covers/ethereum-block-building-builders-relays-and-proposers.jpg" alt="Ethereum Block Building: Builders, Relays and Proposers"></figure>
+  <div class="s48eadf1"><p>Ethereum block building can be concentrated among a small set of builders, even though the consensus protocol selects a different validator to propose each slot. To understand where power sits, look separately at which builders win blocks, which relays connect them to validators, and which validators are selected to propose.</p>
+<p>MEV-Boost connects validators to builders through relays. Builders assemble candidate blocks that may include MEV opportunities; relays pass bids to validators, and the validator selected for the slot proposes a block. Flashbots is one example in this infrastructure: its use of MEV-Boost makes the different trust points visible. This publication looks at <a href="https://dailyblockchainnews.github.io/flashbots-who-controls-each-step/">how Flashbots earns trust by layer</a>.</p>
+<p>That path separates block construction from block proposal. A builder can influence the contents of a candidate block, while the selected validator has the proposer role for that slot. The relay sits between them, passing bids and connecting participants. Each layer has a different kind of concentration and a different dependency.</p>
+<h2>Builder concentration starts with the blocks that win</h2>
+<p>Builders compete by assembling candidate blocks and offering bids through relays. Specialized builders can gain share by attracting order flow, running capable infrastructure, and optimizing blocks. Those advantages can make their blocks more likely to win, concentrating block construction even when the protocol continues to select proposers across validators.</p>
+<p>Imagine one slot with several candidate blocks available through relays. The consensus protocol has already selected a validator for that slot. Before the validator acts, the candidates come from different builders; after it chooses a bid and proposes the corresponding block, one builder's work supplies the block that gets proposed. The slot and selected validator stay the same. What changes is which candidate block is used.</p>
+<p>This is an illustrative slot, not a report of a particular event. It shows why counting validator proposals alone cannot describe builder concentration: the validator proposes, but a builder may have constructed the block. To assess builder share, compare winning blocks over a stated period and identify who operated the builders behind them.</p>
+<p>Builder names need careful treatment. A name shown in data may represent an operator, a brand, or an arrangement involving multiple operators. Grouping by name can therefore produce a different picture from grouping by the people or organizations running the infrastructure. State which grouping you use and the period covered before comparing shares.</p>
+<h2>Relays and proposers show different dependencies</h2>
+<p>Relay concentration concerns the routes through which bids pass, rather than the builders that create blocks or validators selected to propose. MEV-Boost relies on relays to connect builders and validators. A relay's availability and policies matter to participants using it, so the number of relays and how participants depend on them are relevant alongside builder market share.</p>
+<p>Proposer concentration concerns the validators chosen by Ethereum's consensus protocol, which selects a validator to propose each slot. That selection is distinct from the builder market: a validator can be selected to propose without having built the candidate block it chooses. Looking at proposer distribution helps describe who gets the proposing role over time, while builder data describes whose blocks are winning.</p>
+<p>For a useful comparison, keep three questions separate: which operators built the winning blocks, which relays carried their bids, and which validators were selected to propose. Market share can describe builder wins over a stated period, but it does not by itself describe relay dependence or proposer choice. Each measure answers a different question about how block building is organized.</p>
+<p>For readers following Ethereum day to day, the distinction helps interpret claims about decentralization. A small group of builders may account for many winning blocks while proposer selection remains a separate protocol process. Relay dependence adds another point to examine. A concentration claim is clearest when it names the layer, the period, and how it groups operators.</p>
+<h2>Related</h2>
+<h3>What does a block builder do on Ethereum?</h3>
+<p>A block builder assembles a candidate Ethereum block and competes to have it selected for a slot. With MEV-Boost, builders can send bids through relays to validators. The builder's role is block construction; the selected validator's role is proposing.</p>
+<h3>What role do relays play in MEV-Boost?</h3>
+<p>Relays connect builders and validators by passing bids. They form an intermediary layer in the block-building path, so relay availability and policies shape the connections participants rely on.</p></div>
+  <aside class="sf223b94">
+    <h2 class="s8079352">More stories</h2>
+    <ul class="sd5197b2">
+<li><a href="/eth-or-usdc-on-monad-choosing-what-to-bridge/">ETH or USDC on Monad: Choosing What to Bridge</a></li><li><a href="/what-is-a-sandwich-attack-on-a-dex-swap-the-price-limit/">What Is a Sandwich Attack on a DEX Swap? The Price Limit</a></li><li><a href="/eu-proposal-targets-russian-crypto-networks-60-banks/">EU proposal targets Russian crypto networks, 60 banks</a></li><li><a href="/excluding-a-bridge-cuts-routes-sometimes-at-a-price/">Excluding a Bridge Cuts Routes, Sometimes at a Price</a></li>    </ul>
+  </aside>
+</article>
+</main>
+
+<footer class="sb1812bb">
+  <div class="sf4f0dbb s839b679">
+    <p class="s188d99f">Hashbeam</p>
+    <ul class="sa7f5db7">
+<li><a href="/">Front page</a></li><li><a href="/archive/">All articles</a></li><li><a href="/about/">Masthead</a></li><li><a href="/privacy/">Privacy &amp; terms</a></li><li><a href="/how-we-report/">How we report</a></li>    </ul>
+    <p class="s9ce7863">News and analysis for information, not financial advice.</p>
+    <p class="s2ef56c5">© 2026 Hashbeam</p>
+  </div>
+</footer>
+</body>
+</html>
