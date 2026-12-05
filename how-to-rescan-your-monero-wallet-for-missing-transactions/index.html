@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en-GB" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to rescan a Monero wallet for missing transactions</title>
+<meta name="description" content="Find a missing Monero payment by checking the wallet and transaction evidence, then scanning from a restore height before the payment.">
+<link rel="canonical" href="https://dailyblockchainnews.github.io/how-to-rescan-your-monero-wallet-for-missing-transactions/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#1a1817">
+<meta name="author" content="The Hashbeam Desk"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Hashbeam">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="How to rescan your Monero wallet for missing transactions">
+<meta property="og:description" content="Find a missing Monero payment by checking the wallet and transaction evidence, then scanning from a restore height before the payment.">
+<meta property="og:url" content="https://dailyblockchainnews.github.io/how-to-rescan-your-monero-wallet-for-missing-transactions/">
+<meta property="og:image" content="https://dailyblockchainnews.github.io/assets/covers/how-to-rescan-your-monero-wallet-for-missing-transactions-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to rescan your Monero wallet for missing transactions"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to rescan your Monero wallet for missing transactions">
+<meta name="twitter:description" content="Find a missing Monero payment by checking the wallet and transaction evidence, then scanning from a restore height before the payment.">
+<meta property="article:published_time" content="2026-12-05T02:37:21+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&amp;family=Inter:wght@400;500;600;700&amp;family=Martian+Mono:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/s9b31fc2faf.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Hashbeam" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://dailyblockchainnews.github.io/#website",
+      "name": "Hashbeam",
+      "url": "https://dailyblockchainnews.github.io/",
+      "publisher": {
+        "@id": "https://dailyblockchainnews.github.io/#org"
+      },
+      "inLanguage": "en-GB",
+      "description": "Hashbeam reports crypto news: protocol upgrades, network security, exchanges, stablecoins, regulation and market structure across blockchains and tokens."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://dailyblockchainnews.github.io/how-to-rescan-your-monero-wallet-for-missing-transactions/#webpage",
+      "url": "https://dailyblockchainnews.github.io/how-to-rescan-your-monero-wallet-for-missing-transactions/",
+      "name": "How to rescan a Monero wallet for missing transactions",
+      "isPartOf": {
+        "@id": "https://dailyblockchainnews.github.io/#website"
+      },
+      "inLanguage": "en-GB"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://dailyblockchainnews.github.io/how-to-rescan-your-monero-wallet-for-missing-transactions/#article",
+      "headline": "How to rescan your Monero wallet for missing transactions",
+      "isAccessibleForFree": true,
+      "description": "Find a missing Monero payment by checking the wallet and transaction evidence, then scanning from a restore height before the payment.",
+      "datePublished": "2026-12-05T02:37:21+00:00",
+      "dateModified": "2026-12-05T02:37:21+00:00",
+      "url": "https://dailyblockchainnews.github.io/how-to-rescan-your-monero-wallet-for-missing-transactions/",
+      "mainEntityOfPage": {
+        "@id": "https://dailyblockchainnews.github.io/how-to-rescan-your-monero-wallet-for-missing-transactions/#webpage"
+      },
+      "inLanguage": "en-GB",
+      "author": {
+        "@id": "https://dailyblockchainnews.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://dailyblockchainnews.github.io/#org"
+      },
+      "wordCount": 875,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://dailyblockchainnews.github.io/assets/covers/how-to-rescan-your-monero-wallet-for-missing-transactions-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://dailyblockchainnews.github.io/assets/covers/how-to-rescan-your-monero-wallet-for-missing-transactions-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://dailyblockchainnews.github.io/assets/covers/how-to-rescan-your-monero-wallet-for-missing-transactions-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dailyblockchainnews.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to rescan your Monero wallet for missing transactions",
+          "item": "https://dailyblockchainnews.github.io/how-to-rescan-your-monero-wallet-for-missing-transactions/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://dailyblockchainnews.github.io/#org",
+      "name": "Hashbeam",
+      "url": "https://dailyblockchainnews.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://dailyblockchainnews.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://dailyblockchainnews.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://dailyblockchainnews.github.io/how-we-report/"
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s1fb3751" href="#main">Skip to main content</a>
+<header class="s21c5601">
+  <div class="sf4f0dbb s6484681">
+    <a class="s0f7e155" href="/">Hashbeam</a>
+    <p class="sd2d39e8">Crypto protocols, markets and policy</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="sf4f0dbb s1522634">
+  <header class="s1b91d5f">
+    <p class="sa3e22fc"><time class="s39232be" datetime="2026-12-05T02:37:21+00:00">2026-12-05 02:37 UTC</time><span class="s6100180">f4b243</span></p>
+    <h1 class="s06f00f2">How to rescan your Monero wallet for missing transactions</h1>
+<p class="s32df8ee">Find a missing Monero payment by checking the wallet and transaction evidence, then scanning from a restore height before the payment.</p>    <p class="sc82b695"><span>The Hashbeam Desk</span><span class="s9d2a29e">·</span><time datetime="2026-12-05T02:37:21+00:00">Dec 5, 2026 · 02:37 UTC</time><span class="s9d2a29e">·</span><span class="s15340cb">5 min read</span></p>
+  </header>
+  <figure class="sd0e714b"><img width="1200" height="630" fetchpriority="high" class="sb855dc0" src="/assets/covers/how-to-rescan-your-monero-wallet-for-missing-transactions.jpg" alt="How to rescan your Monero wallet for missing transactions"></figure>
+  <div class="s48eadf1"><p>Back up your Monero wallet files before changing scan settings, because recovery depends on keeping the right wallet and its local records intact. To find a missing incoming payment, confirm the wallet and node are synchronized, then scan the transaction or rescan the blockchain from a restore height before the payment’s block.</p>
+<h2>A balance rescan does not find skipped incoming history</h2>
+<p>Monero GUI’s “Rescan wallet balance” control revisits spent outputs so the wallet can correct its accounting. It does not replace a blockchain scan from an earlier restore height when the wallet skipped the block containing an incoming payment. Monero’s encrypted transactions are identified by scanning with the wallet’s private view key; a restore height above the payment’s block excludes it from that scan. The <a href="https://github.com/monero-ecosystem/monero-GUI-guide/blob/master/monero-GUI-guide.md" rel="nofollow noopener">Monero GUI guide</a> describes the balance control, while the <a href="https://www.getmonero.org/resources/user-guides/change-restore-height.html" rel="nofollow noopener">restore-height instructions</a> explain when to rescan from an earlier block.</p>
+<h2>Rescan from before the missing payment</h2>
+<p>Follow these steps to move from a suspected missing payment to a confirmed wallet entry or evidence for the sender:</p>
+<ol>
+<li><p>Back up the wallet file and its .keys file, and record the wallet path shown in Monero GUI’s Settings &gt; Info page. Preserve transaction notes and other local metadata as well: the wallet cache can hold recipient addresses, transaction keys and descriptions that a blockchain rescan cannot recreate. Confirm you opened the expected wallet by comparing its receiving address with the address given to the sender. Also wait for the connected node and wallet to finish synchronizing before drawing conclusions from the history.</p>
+<p>A withdrawal sent through a Monero bridge is one case where the operator’s payout record can help identify the payment. Use the service to retrieve the Monero-side transaction ID: <a href="https://monerobridge.org" rel="noopener">how to use monero bridge</a>. Keep that ID with the recipient address and any transaction key supplied by the sender.</p></li>
+<li><p>Scan a known transaction directly before rescanning the full history. In Monero GUI, open Settings &gt; Wallet &gt; Scan transaction, enter the transaction ID, and submit it. If the wallet finds an output, the balance and transaction history update. This targeted scan is useful when you have a reliable ID, but Monero’s <a href="https://www.getmonero.org/resources/user-guides/scan-txid.html" rel="nofollow noopener">transaction-scanning instructions</a> warn that sending transaction IDs to a remote node may affect privacy. Use a node you trust or your own node when that disclosure matters.</p></li>
+<li><p>Lower the restore height when the targeted scan does not recover the payment or when earlier history may be missing. In Settings &gt; Info, choose Change beside Wallet restore height and enter a block height before the earliest expected incoming payment. A date estimate from before that payment is also usable when the block is unknown; scanning earlier may take longer, but scanning from a height that is too high can omit outputs. Confirm the change and let wallet synchronization finish. If you use a local node that is still syncing, wallet recovery must wait for the node to catch up. The wallet may save its previous cache as a backup when the rescan begins; keep that file, since the earlier cache may contain local notes that cannot be recovered from chain data.</p></li>
+<li><p>Inspect the synchronized transaction history for the incoming amount and date. Recovery is complete when the payment appears in the expected wallet history. If it remains absent, ask the sender for the transaction ID, transaction key and exact recipient address, then verify the proof against an up-to-date blockchain. Monero GUI’s Advanced &gt; Prove/Check page can check those details; the <a href="https://www.getmonero.org/resources/user-guides/prove-payment.html" rel="nofollow noopener">payment-verification instructions</a> explain the evidence. A transaction key, ID and address let the recipient verify the payment without the private spend key. Confirm that the checked address matches the wallet’s receiving address; a different destination identifies an address mismatch for the sender to investigate.</p></li>
+</ol>
+<h2>Monero wallet recovery and payment verification</h2>
+<h3>Can a view-only Monero wallet find incoming payments?</h3>
+<p>Yes. A view-only wallet uses the private view key to identify incoming payments, but it cannot spend them. Its displayed balance may not include spent-output accounting unless key images are imported from the spend wallet.</p>
+<h3>How do I verify a Monero payment with a transaction key?</h3>
+<p>Use the sender’s transaction key, transaction ID and recipient address in Monero GUI’s Advanced &gt; Prove/Check page. Check that the address is yours and that the reported amount matches the payment.</p>
+<h3>How do I import key images into a view-only wallet?</h3>
+<p>Export key images from the spend-capable wallet and import that file into the view-only wallet. The key images let it account for outputs already spent; use a local node or a trusted remote node for this operation.</p>
+<h3>How can I restore saved transaction notes?</h3>
+<p>Use the wallet cache backup created when the restore height changed, if Monero GUI saved one. Notes and transaction metadata are local records, so they cannot be reconstructed by rescanning the blockchain.</p>
+<h3>How do I verify a Monero wallet download?</h3>
+<p>Follow Monero’s official verification instructions for your operating system and verify the release before opening it. A valid signature or hash confirms the downloaded files match the project’s release.</p>
+<h3>How do I run my own Monero node?</h3>
+<p>Install Monero’s official software, let the node synchronize, then connect Monero GUI to the local daemon. A synchronized local node supplies the wallet’s chain scan without sending its transaction-ID query to someone else’s remote node.</p></div>
+  <aside class="sf223b94">
+    <h2 class="s8079352">More stories</h2>
+    <ul class="sd5197b2">
+<li><a href="/switzerlands-bbit-spot-bitcoin-etf-starts-trading-on-six/">Switzerland’s BBIT spot bitcoin ETF starts trading on SIX</a></li><li><a href="/how-to-check-a-paraswap-quote-before-swapping-usdt-for-dai/">How to check a ParaSwap quote before swapping USDT for DAI</a></li><li><a href="/why-you-pay-fees-twice-when-bridging-crypto/">Why You Pay Fees Twice When Bridging Crypto</a></li><li><a href="/how-to-get-pol-for-gas-when-funds-are-on-another-chain/">How to Get POL for Gas When Funds Are on Another Chain</a></li>    </ul>
+  </aside>
+</article>
+</main>
+
+<footer class="sb1812bb">
+  <div class="sf4f0dbb s839b679">
+    <p class="s188d99f">Hashbeam</p>
+    <ul class="sa7f5db7">
+<li><a href="/">Front page</a></li><li><a href="/archive/">All articles</a></li><li><a href="/about/">Masthead</a></li><li><a href="/privacy/">Privacy &amp; terms</a></li><li><a href="/how-we-report/">How we report</a></li>    </ul>
+    <p class="s9ce7863">News and analysis for information, not financial advice.</p>
+    <p class="s2ef56c5">© 2026 Hashbeam</p>
+  </div>
+</footer>
+</body>
+</html>
